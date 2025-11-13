@@ -1,0 +1,14 @@
+{
+  "stock": [
+    {
+      "id": 1,
+      "name": "Cable HDMI",
+      "cuantity": 50
+    },
+    {
+      "id": 2,
+      "name": "Monitor",
+      "cuantity": 10
+    }
+  ]
+}
